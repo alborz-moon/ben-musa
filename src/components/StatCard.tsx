@@ -1,0 +1,2 @@
+import { SvgIconComponent } from '@mui/icons-material';
+export default function StatCard({label,value,delta,icon:Icon,tone='teal',note}:{label:string;value:string;delta?:string;icon:SvgIconComponent;tone?:string;note?:string}){return <div className="stat-card"><div className={`stat-icon ${tone}`}><Icon/></div><div className="stat-copy"><span>{label}</span><strong>{value}</strong><small className={delta?.startsWith('+')?'positive':'muted'}>{delta||note}</small></div></div>}

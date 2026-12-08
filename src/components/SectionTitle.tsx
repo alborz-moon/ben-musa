@@ -1,0 +1,1 @@
+export default function SectionTitle({title,action,children}:{title:string;action?:React.ReactNode;children?:React.ReactNode}){return <div className="section-title"><div><h2>{title}</h2>{children&&<p>{children}</p>}</div>{action}</div>}
